@@ -10,3 +10,5 @@
 /packages
 /VT.QuickBooks/bin
 /VT.QuickBooks/obj
+config.bat
+node_modules
